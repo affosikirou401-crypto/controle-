@@ -1,0 +1,125 @@
+/* Réinitialisation de base pour supprimer les marges par défaut */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.4;
+    color: #333;
+    background-color: #fff;
+}
+
+/* --- SECTION HAUT (Header sombre) --- */
+.section_haut {
+    background-color: #4a4a4a; /* Gris foncé identique à l'image */
+    color: white;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.section_haut h1 {
+    font-size: 3rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.director {
+    font-size: 1.2rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+/* --- MISE EN PAGE PRINCIPALE (Flexbox) --- */
+.section_bas {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* --- COLONNE GAUCHE (Sidebar dorée) --- */
+.div_gauche_sec_bas {
+    background-color: #f2d48d; /* Couleur sable/dorée */
+    width: 35%; /* Largeur proportionnelle à l'image */
+    padding: 30px;
+}
+
+.div_gauche_sec_bas h2 {
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+    color: #000;
+}
+
+.div_gauche_sec_bas ul {
+    list-style-type: disc;
+    margin-left: 20px;
+    margin-bottom: 20px;
+}
+
+.div_gauche_sec_bas li {
+    margin-bottom: 8px;
+}
+
+/* Lignes de séparation blanches dans la barre latérale */
+.hr_div_gauche {
+    border: 0;
+    border-top: 1px solid white;
+    margin: 20px 0;
+}
+
+/* --- COLONNE DROITE (Contenu principal) --- */
+.section_bas > div:not(.div_gauche_sec_bas) {
+    width: 65%;
+    padding: 40px;
+}
+
+/* Résumé professionnel en haut à droite */
+.section_bas p {
+    margin-bottom: 20px;
+    text-align: justify;
+}
+
+/* Expériences professionnelles */
+h2 {
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin-top: 10px;
+    margin-bottom: 15px;
+}
+
+.section_bas hr {
+    border: 0;
+    border-top: 1px solid #333;
+    margin: 20px 0;
+}
+
+/* Style des titres de postes et dates */
+span {
+    display: block;
+    font-weight: bold;
+    color: #666;
+}
+
+b {
+    display: inline-block;
+    margin-bottom: 10px;
+}
+
+em {
+    font-style: italic;
+    color: #444;
+}
+
+/* Liste des missions */
+.section_bas ul {
+    list-style-type: disc;
+    margin-left: 20px;
+    margin-bottom: 25px;
+}
+
+/* Masquer le div parasite en bas de votre HTML */
+.dv1 {
+    display: none;
+}
